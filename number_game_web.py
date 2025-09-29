@@ -211,7 +211,7 @@ def handle_timed_guess(guess):
             end_timed_mode()
             return True
     else:
-        st.error(f"错误！正确答案是 {st.session_state.target_number}")
+        st.error(f"错误！菜啊正确答案是 {st.session_state.target_number}")
 
         # 检查时间是否用完
         if remaining_time <= 0:
@@ -491,4 +491,5 @@ def main():
 
 # 运行应用
 if __name__ == "__main__":
+
     main()
